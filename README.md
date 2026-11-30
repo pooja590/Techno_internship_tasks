@@ -1,4 +1,4 @@
-# 🐍 Python Internship Tasks – Day 1 to Day 4
+# 💻✍️ Python Internship Tasks – Day 1 to Day 4
 
 Welcome to my **Python Internship Tasks Repository!** 🚀
 
